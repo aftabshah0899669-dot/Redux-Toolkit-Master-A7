@@ -1,0 +1,5 @@
+{
+  "name": "Redux Toolkit Master",
+  "description": "A robust demonstration of Redux Toolkit concepts including store configuration, slices, actions, and typed hooks, wrapped in a modern UI.",
+  "requestFramePermissions": []
+}
